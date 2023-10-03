@@ -36,8 +36,10 @@ I can write and submit a new workout.
 As a logged in or logged out user, I want to be able to view a selection of the most recent workouts.
 
 When I'm on the /workouts page:
+View all previous workouts
 
 When I'm on the /workouts/:id page:
+view a workout by id
 
 ### [Updating workouts]
 As a logged in user, I want to be able to edit my workouts by clicking an Edit button associated with the workout anywhere that workout appears.
