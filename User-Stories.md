@@ -32,7 +32,7 @@ So that I can easily log out to keep my information secure.
 As a logged in user, I want to be able to post new Workouts.
 When I'm on the /new-workouts page:
 I can write and submit a new workout.
-[Viewing workouts]
+### [Viewing workouts]
 As a logged in or logged out user, I want to be able to view a selection of the most recent workouts.
 
 When I'm on the /workouts page:
