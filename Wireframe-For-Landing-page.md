@@ -1,1 +1,1 @@
-![Xercise](https://github.com/XavierAG/Xercise/assets/113067841/b9b78ef8-8ec9-4255-8615-9bad28376f08)
+![Xercise (1)](https://github.com/XavierAG/Xercise/assets/113067841/a902cfe1-8b88-4942-a0e4-3ea2e31507c2)
