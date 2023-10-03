@@ -49,7 +49,7 @@ As a logged in user, I want to be able to delete my workouts by clicking a Delet
 When I'm on the /workouts, /workouts/:id, or /users/:id/workouts pages:
 I can click "Delete" to permanently delete a workout I have posted.
 
-[2. Exercises]
+# [2. Exercises]
 [Create Exercises]
 As a logged in user, I want to be able to post new exercises.
 When I'm on the /exercise page:
